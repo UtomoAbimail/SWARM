@@ -1,0 +1,35 @@
+Label: v4 | crop: orang
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\utomo\kaggle-jupyter\notebooks\dataslayer\scripts\train_cnn.py:227: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  jadwal.step()
+fold 0 epoch 0 loss 1.0900 | 225 dtk
+fold 0 epoch 1 loss 0.6756 | 397 dtk
+fold 0 epoch 2 loss 0.5865 | 535 dtk
+fold 0 epoch 3 loss 0.5551 | 676 dtk
+fold 0 F1 valid 0.7571 | 778 dtk
+C:\Users\utomo\kaggle-jupyter\notebooks\dataslayer\scripts\train_cnn.py:227: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  jadwal.step()
+fold 1 epoch 0 loss 1.0769 | 915 dtk
+fold 1 epoch 1 loss 0.6641 | 1052 dtk
+fold 1 epoch 2 loss 0.5847 | 1190 dtk
+fold 1 epoch 3 loss 0.5563 | 1335 dtk
+fold 1 F1 valid 0.8241 | 1431 dtk
+fold 2 epoch 0 loss 1.0459 | 1576 dtk
+fold 2 epoch 1 loss 0.6542 | 1720 dtk
+fold 2 epoch 2 loss 0.5762 | 1864 dtk
+fold 2 epoch 3 loss 0.5470 | 2011 dtk
+fold 2 F1 valid 0.7879 | 2109 dtk
+C:\Users\utomo\kaggle-jupyter\notebooks\dataslayer\scripts\train_cnn.py:227: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  jadwal.step()
+fold 3 epoch 0 loss 1.0543 | 2256 dtk
+fold 3 epoch 1 loss 0.6706 | 2402 dtk
+fold 3 epoch 2 loss 0.5917 | 2547 dtk
+fold 3 epoch 3 loss 0.5574 | 2690 dtk
+fold 3 F1 valid 0.8029 | 2786 dtk
+fold 4 epoch 0 loss 1.0776 | 2933 dtk
+fold 4 epoch 1 loss 0.6681 | 3079 dtk
+fold 4 epoch 2 loss 0.5963 | 3226 dtk
+fold 4 epoch 3 loss 0.5564 | 3373 dtk
+fold 4 F1 valid 0.8179 | 3471 dtk
+CV: {'mean': 0.7979751547438032, 'std': 0.02398935582362555, 'folds': [0.75708, 0.82409, 0.78788, 0.80295, 0.81788], 'overall': 0.7956534744930237}
+SELESAI

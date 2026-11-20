@@ -1,0 +1,36 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\utomo\kaggle-jupyter\notebooks\dataslayer\scripts\train_cnn.py:189: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  jadwal.step()
+fold 0 epoch 0 loss 1.0750 | 146 dtk
+fold 0 epoch 1 loss 0.6704 | 285 dtk
+fold 0 epoch 2 loss 0.5851 | 420 dtk
+fold 0 epoch 3 loss 0.5535 | 555 dtk
+fold 0 F1 valid 0.7877 | 665 dtk
+C:\Users\utomo\kaggle-jupyter\notebooks\dataslayer\scripts\train_cnn.py:189: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  jadwal.step()
+fold 1 epoch 0 loss 1.0733 | 819 dtk
+fold 1 epoch 1 loss 0.6683 | 967 dtk
+fold 1 epoch 2 loss 0.5851 | 1114 dtk
+fold 1 epoch 3 loss 0.5550 | 1263 dtk
+fold 1 F1 valid 0.7882 | 1363 dtk
+fold 2 epoch 0 loss 1.0610 | 1511 dtk
+fold 2 epoch 1 loss 0.6553 | 1659 dtk
+fold 2 epoch 2 loss 0.5771 | 1808 dtk
+fold 2 epoch 3 loss 0.5467 | 1956 dtk
+fold 2 F1 valid 0.7682 | 2056 dtk
+C:\Users\utomo\kaggle-jupyter\notebooks\dataslayer\scripts\train_cnn.py:189: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  jadwal.step()
+fold 3 epoch 0 loss 1.0490 | 2205 dtk
+fold 3 epoch 1 loss 0.6629 | 2354 dtk
+fold 3 epoch 2 loss 0.5854 | 2503 dtk
+fold 3 epoch 3 loss 0.5544 | 2652 dtk
+fold 3 F1 valid 0.7591 | 2751 dtk
+C:\Users\utomo\kaggle-jupyter\notebooks\dataslayer\scripts\train_cnn.py:189: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  jadwal.step()
+fold 4 epoch 0 loss 1.0684 | 2896 dtk
+fold 4 epoch 1 loss 0.6696 | 3044 dtk
+fold 4 epoch 2 loss 0.5910 | 3193 dtk
+fold 4 epoch 3 loss 0.5539 | 3342 dtk
+fold 4 F1 valid 0.8230 | 3443 dtk
+CV: {'mean': 0.7852558645630127, 'std': 0.0219750022875138, 'folds': [0.7877, 0.78822, 0.76821, 0.75913, 0.82303], 'overall': 0.7851910446896134}
+SELESAI

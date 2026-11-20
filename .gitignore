@@ -1,0 +1,27 @@
+# Data lomba mentah: DILARANG diunggah ulang (aturan lomba, data wajah). Hanya label buatan kita & metadata yang ikut.
+data/*
+!data/folds.csv
+!data/videos.csv
+!data/label_jendela_v1.csv
+!data/label_jendela_v3.csv
+!data/label_jendela_v4.csv
+
+# Bobot model (file ~125 MB, di atas batas 100 MB GitHub) -> dikirim terpisah sebagai zip.
+models/
+
+# Frame & fitur besar: bisa dibuat ulang dengan scripts/extract_*.py
+features/frames_640/
+features/small/
+features/dino/
+features/facehand/
+features/small_test.npy
+features/dino_win_*.npy
+
+# Gambar berisi wajah peserta (privasi)
+lembar_cek/
+scripts/*.jpg
+*.png
+
+# Lain-lain
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,7 @@
+Label: v4 | crop: tangan
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\utomo\kaggle-jupyter\notebooks\dataslayer\scripts\train_cnn.py:227: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  jadwal.step()
+fold 0 epoch 0 loss 1.0853 | 151 dtk
+fold 0 epoch 1 loss 0.6748 | 297 dtk
+fold 0 epoch 2 loss 0.5846 | 445 dtk

@@ -1,0 +1,33 @@
+Model video R(2+1)D-18 | label v4 | kelas: ['Checking_Smartwatch', 'Looking_Around', 'Looking_Under_the_Desk', 'Netral', 'Reading_Hidden_Notes', 'Repeated_Peeking', 'Thinking', 'Using_Smartwatch']
+fold 0 epoch 0 loss 1.2663 | 318 dtk
+fold 0 epoch 1 loss 0.8738 | 642 dtk
+fold 0 epoch 2 loss 0.7222 | 966 dtk
+fold 0 epoch 3 loss 0.6144 | 1294 dtk
+fold 0 epoch 4 loss 0.5725 | 1619 dtk
+fold 0 F1 valid 0.8375 | 1712 dtk
+fold 1 epoch 0 loss 1.2849 | 2054 dtk
+fold 1 epoch 1 loss 0.8601 | 2394 dtk
+fold 1 epoch 2 loss 0.7180 | 2736 dtk
+fold 1 epoch 3 loss 0.6240 | 3078 dtk
+fold 1 epoch 4 loss 0.5719 | 3421 dtk
+fold 1 F1 valid 0.8332 | 3506 dtk
+fold 2 epoch 0 loss 1.2627 | 3840 dtk
+fold 2 epoch 1 loss 0.8593 | 4190 dtk
+fold 2 epoch 2 loss 0.7068 | 4534 dtk
+fold 2 epoch 3 loss 0.6115 | 4875 dtk
+fold 2 epoch 4 loss 0.5735 | 5219 dtk
+fold 2 F1 valid 0.8341 | 5312 dtk
+fold 3 epoch 0 loss 1.2586 | 5661 dtk
+fold 3 epoch 1 loss 0.8496 | 6002 dtk
+fold 3 epoch 2 loss 0.7148 | 6346 dtk
+fold 3 epoch 3 loss 0.6104 | 6697 dtk
+fold 3 epoch 4 loss 0.5682 | 7040 dtk
+fold 3 F1 valid 0.8055 | 7124 dtk
+fold 4 epoch 0 loss 1.2777 | 7470 dtk
+fold 4 epoch 1 loss 0.8827 | 7812 dtk
+fold 4 epoch 2 loss 0.7197 | 8156 dtk
+fold 4 epoch 3 loss 0.6201 | 8503 dtk
+fold 4 epoch 4 loss 0.5734 | 8850 dtk
+fold 4 F1 valid 0.8785 | 8936 dtk
+CV: {'mean': 0.8377442595791011, 'std': 0.023395618563050825, 'folds': [0.83747, 0.83316, 0.83409, 0.80549, 0.87851], 'overall': 0.8378595297709771}
+SELESAI

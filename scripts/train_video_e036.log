@@ -1,0 +1,23 @@
+Model video R(2+1)D-18 | label v4 | kelas: ['Checking_Smartwatch', 'Looking_Around', 'Looking_Under_the_Desk', 'Netral', 'Reading_Hidden_Notes', 'Repeated_Peeking', 'Thinking', 'Using_Smartwatch']
+fold 0 DIMUAT dari e036_video_r2p1d_fold0.pt | F1 valid 0.8392
+fold 1 DIMUAT dari e036_video_r2p1d_fold1.pt | F1 valid 0.8377
+fold 2 epoch 0 loss 1.2608 | 837 dtk
+fold 2 epoch 1 loss 0.8680 | 1444 dtk
+fold 2 epoch 2 loss 0.7158 | 2051 dtk
+fold 2 epoch 3 loss 0.6132 | 2618 dtk
+fold 2 epoch 4 loss 0.5653 | 3229 dtk
+fold 2 F1 valid 0.8449 | 3366 dtk
+fold 3 epoch 0 loss 1.3111 | 3964 dtk
+fold 3 epoch 1 loss 0.8519 | 4471 dtk
+fold 3 epoch 2 loss 0.7187 | 4980 dtk
+fold 3 epoch 3 loss 0.6158 | 5595 dtk
+fold 3 epoch 4 loss 0.5699 | 6201 dtk
+fold 3 F1 valid 0.8005 | 6326 dtk
+fold 4 epoch 0 loss 1.2984 | 6682 dtk
+fold 4 epoch 1 loss 0.8857 | 7021 dtk
+fold 4 epoch 2 loss 0.7236 | 7361 dtk
+fold 4 epoch 3 loss 0.6222 | 7703 dtk
+fold 4 epoch 4 loss 0.5757 | 8047 dtk
+fold 4 F1 valid 0.8737 | 8138 dtk
+CV: {'mean': 0.8391925167040565, 'std': 0.023317120525151593, 'folds': [0.83922, 0.83774, 0.84485, 0.8005, 0.87365], 'overall': 0.8391173890670783}
+SELESAI

@@ -1,0 +1,17 @@
+seed 0 fold 0 selesai | 17 dtk
+seed 0 fold 1 selesai | 32 dtk
+seed 0 fold 2 selesai | 47 dtk
+seed 0 fold 3 selesai | 62 dtk
+seed 0 fold 4 selesai | 77 dtk
+seed 1 fold 0 selesai | 91 dtk
+seed 1 fold 1 selesai | 106 dtk
+seed 1 fold 2 selesai | 120 dtk
+seed 1 fold 3 selesai | 135 dtk
+seed 1 fold 4 selesai | 150 dtk
+seed 2 fold 0 selesai | 164 dtk
+seed 2 fold 1 selesai | 179 dtk
+seed 2 fold 2 selesai | 193 dtk
+seed 2 fold 3 selesai | 207 dtk
+seed 2 fold 4 selesai | 222 dtk
+CV: {'mean': 0.7011588410036509, 'std': 0.034035638122546986, 'folds': [0.71971, 0.67929, 0.67897, 0.75948, 0.66834], 'overall': 0.7012612127076674}
+SELESAI
